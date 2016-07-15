@@ -2,6 +2,8 @@ Welcome to the Tiny VFS wiki!
 
 # Getting started
 
+**NOTE: Tiny VFS only works with C++11 and newer!**
+
 First, you need to clone the Tiny VFS repository:
 
 ```
@@ -47,4 +49,11 @@ Make sure that when you no longer need to use the VFS, you must call:
 
 ```cpp
 TinyVFS::FS()->Close();
+```
+
+Finally, to compile your code with Tiny VFS, you will need to link against the static library located in tinyvfs/lib:
+To compile with g++:
+
+```
+g++ -o yourfile.exe -std=c++11 yourfile.cpp tinyvfs/lib/tinyvfs.a
 ```
